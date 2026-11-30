@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HelloDevOps.Tests/HelloDevOps.Tests.csproj" />
+  <Project Path="HelloDevOps/HelloDevOps.csproj" />
+</Solution>
