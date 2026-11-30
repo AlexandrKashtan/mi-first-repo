@@ -1,0 +1,10 @@
+services:
+  app:
+    image: ghcr.io/alexandrkashtan/hellodevops:latest
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - app-data:/data
+
+volumes:
+  app-data:
